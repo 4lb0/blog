@@ -4,6 +4,11 @@ require_once 'common.php';
 
 use Blog\Posts;
 
+copy(
+    __DIR__ . '/assets/merriweather.woff2',
+    __DIR__ . '/public/merriweather.woff2'
+);
+
 write(
     'index',
     'home', [
