@@ -5,8 +5,15 @@
   <link>https://blog.albo.ar</link>
   <description>Blog de Albo</description>
   <language>es</language>
-  <lastBuildDate>Mon, 23 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
   <atom:link href="https://blog.albo.ar/rss.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Mi e-reader es una netbook del 2010</title>
+    <link>https://blog.albo.ar/ereader-con-una-netbook-de-2010.html</link>
+    <description>Cómo convertí una HP Mini 110 en un e-reader de 376 MB con Alpine, OpenCode y mucha paciencia.</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <guid>https://blog.albo.ar/ereader-con-una-netbook-de-2010.html</guid>
+  </item>
   <item>
     <title>Tips para trabajar con agentes</title>
     <link>https://blog.albo.ar/tips-para-trabajar-con-agentes.html</link>
