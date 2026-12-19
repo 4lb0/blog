@@ -66,6 +66,11 @@ generaba una ISO nueva y la metía de nuevo en el pendrive. Tardaba una eternida
 Cuando por fin conseguí el flujo de trabajo con SSH, el progreso se volvió
 rapidísimo.
 
+Otra cosa que me olvidé de contar: para pasar archivos probé Samba, que parecía
+lo más práctico para guardar archivos, pero no funcionó. rsync también me tiraba
+errores de escritura. Al final terminé con una web a la que podés subirle
+archivos, borrarlos y renombrarlos.
+
 ## Pensamientos finales
 
 El sistema operativo final pesa unos ~376 MB. Todo el proceso fue bastante
